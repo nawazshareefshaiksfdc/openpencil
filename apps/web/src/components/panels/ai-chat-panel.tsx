@@ -60,7 +60,7 @@ export function AIChatMinimizedBar() {
     <button
       type="button"
       onClick={toggleMinimize}
-      className="h-8 bg-card border border-border rounded-lg flex items-center gap-1.5 px-3 shadow-lg hover:bg-accent transition-colors"
+      className="h-8 bg-card border border-border rounded-lg hidden items-center gap-1.5 px-3 shadow-lg hover:bg-accent transition-colors"
     >
       <MessageSquare size={13} className="text-muted-foreground" />
       <span className="text-xs text-muted-foreground max-w-[120px] truncate">

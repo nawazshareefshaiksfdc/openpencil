@@ -90,7 +90,7 @@ function AgentStatusButton() {
           variant="ghost"
           size="sm"
           onClick={() => useAgentSettingsStore.getState().setDialogOpen(true)}
-          className="h-7 px-2 text-muted-foreground hover:text-foreground"
+          className="h-7 px-2 text-muted-foreground hover:text-foreground hidden"
         >
           {hasAny ? (
             <div className="flex items-center gap-1.5">
@@ -371,14 +371,14 @@ export default function TopBar() {
           <TooltipContent side="bottom">{t('topbar.save')}</TooltipContent>
         </Tooltip>
 
-        <div className="w-px h-3.5 bg-border/60 mx-1" />
+        <div className="w-px h-3.5 bg-border/60 mx-1 hidden" />
 
         <Tooltip>
           <TooltipTrigger asChild>
             <Button
               variant="ghost"
               size="icon-sm"
-              className="text-muted-foreground"
+              className="text-muted-foreground hidden"
               onClick={() => useCanvasStore.getState().setFigmaImportDialogOpen(true)}
             >
               <FigmaLogo className="w-3.5 h-3.5" />
@@ -404,7 +404,7 @@ export default function TopBar() {
       <div className="flex items-center gap-0.5 app-region-no-drag electron-win-controls-pad">
         <AgentStatusButton />
 
-        <div className="w-px h-3.5 bg-border/60 mx-1" />
+        <div className="w-px h-3.5 bg-border/60 mx-1 hidden" />
 
         <LanguageSelector />
 
